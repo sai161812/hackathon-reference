@@ -86,7 +86,7 @@ User submits form
   → POST /api/process
   → LLM call with structured prompt
   → Response parsed + stored
-  → Result rendered to user  (~2s)
+  → Result rendered to user
 ```
 
 **AI Tools:**
