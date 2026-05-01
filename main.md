@@ -26,7 +26,7 @@ A concise field guide — tips, frameworks, and tools to move fast and present w
 > *"For [user] who [problem], [product] is a [category] that [benefit]. Unlike [alternative], we [differentiator]."*
 
 **Pitch tips:**
-- Lead with the problem, not the product — judges should feel the pain before you offer the cure
+- Lead with the problem, not the product .Judges should feel the pain before you offer the cure
 - One concrete number beats three vague claims
 - End with the demo, not before it
 
